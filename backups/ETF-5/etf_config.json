@@ -1,0 +1,20 @@
+{
+    "P_RAW": 334568708,
+    "TARGET_RATE": 20.0,
+    "ITEMS": [
+        {
+            "name": "KODEX AI\ubc18\ub3c4\uccb4",
+            "code": "395160",
+            "qty": 11548
+        },
+        {
+            "name": "\uc2e0\ud55c\uc2a4\ub178\uc6b0\ubcfc\uc778\ucef4",
+            "base_val": 126505580,
+            "qty": 83200534
+        }
+    ],
+    "TELEGRAM": {
+        "token": "8208099153:AAFdy6gpSHze14YoPySiJYVMg12Wma8-vCE",
+        "chat_id": "645537358"
+    }
+}
